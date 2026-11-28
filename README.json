@@ -114,7 +114,7 @@
             "open_issues": 0,
             "owner": "M-3LAB",
             "repo": "awesome-3d-anomaly-detection",
-            "stars": 154,
+            "stars": 155,
             "topics": [
               "3d",
               "anomaly-detection",
@@ -216,7 +216,7 @@
             "open_issues": 31,
             "owner": "guojiajeremy",
             "repo": "Dinomaly",
-            "stars": 556,
+            "stars": 557,
             "topics": [
               "anomaly-detection"
             ]
@@ -336,7 +336,7 @@
             "open_issues": 84,
             "owner": "amazon-science",
             "repo": "patchcore-inspection",
-            "stars": 1458,
+            "stars": 1460,
             "topics": []
           },
           "first_seen": "2026-08-28T17:30:13.771Z"
@@ -852,11 +852,11 @@
             "id": 423775360,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-27T15:14:27Z",
-            "open_issues": 107,
+            "last_commit": "2026-11-27T18:30:09Z",
+            "open_issues": 110,
             "owner": "open-edge-platform",
             "repo": "anomalib",
-            "stars": 6435,
+            "stars": 6436,
             "topics": [
               "anomaly-detection",
               "anomaly-localization",
@@ -984,7 +984,7 @@
                 "open_issues": 2,
                 "owner": "mala-lab",
                 "repo": "IDEAL",
-                "stars": 10,
+                "stars": 11,
                 "topics": [
                   "anomaly-detection",
                   "few-shot-anomaly-detection"
@@ -1886,7 +1886,7 @@
                 "open_issues": 5,
                 "owner": "ymxlzgy",
                 "repo": "FoundAD",
-                "stars": 111,
+                "stars": 112,
                 "topics": [
                   "anomaly-detection",
                   "anomaly-detection-algorithm",
@@ -2639,7 +2639,7 @@
                 "open_issues": 31,
                 "owner": "guojiajeremy",
                 "repo": "Dinomaly",
-                "stars": 556,
+                "stars": 557,
                 "topics": [
                   "anomaly-detection"
                 ]
@@ -3131,11 +3131,11 @@
             "id": 423775360,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-27T15:14:27Z",
-            "open_issues": 107,
+            "last_commit": "2026-11-27T18:30:09Z",
+            "open_issues": 110,
             "owner": "open-edge-platform",
             "repo": "anomalib",
-            "stars": 6435,
+            "stars": 6436,
             "topics": [
               "anomaly-detection",
               "anomaly-localization",
@@ -3241,7 +3241,7 @@
             "open_issues": 5,
             "owner": "cnulab",
             "repo": "HiAD",
-            "stars": 141,
+            "stars": 143,
             "topics": []
           },
           "first_seen": "2026-08-28T17:30:13.771Z"
@@ -4121,7 +4121,7 @@
                     "open_issues": 84,
                     "owner": "amazon-science",
                     "repo": "patchcore-inspection",
-                    "stars": 1458,
+                    "stars": 1460,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T17:30:13.771Z"
@@ -6433,7 +6433,7 @@
                     "open_issues": 5,
                     "owner": "ymxlzgy",
                     "repo": "FoundAD",
-                    "stars": 111,
+                    "stars": 112,
                     "topics": [
                       "anomaly-detection",
                       "anomaly-detection-algorithm",
@@ -6471,7 +6471,7 @@
                     "open_issues": 5,
                     "owner": "ymxlzgy",
                     "repo": "FoundAD",
-                    "stars": 111,
+                    "stars": 112,
                     "topics": [
                       "anomaly-detection",
                       "anomaly-detection-algorithm",
@@ -6509,7 +6509,7 @@
                     "open_issues": 5,
                     "owner": "gaobb",
                     "repo": "MetaUAS",
-                    "stars": 99,
+                    "stars": 100,
                     "topics": [
                       "anomaly-detection",
                       "few-shot-anomaly-detection",
@@ -6891,7 +6891,7 @@
                     "open_issues": 2,
                     "owner": "mala-lab",
                     "repo": "IDEAL",
-                    "stars": 10,
+                    "stars": 11,
                     "topics": [
                       "anomaly-detection",
                       "few-shot-anomaly-detection"
@@ -8632,7 +8632,7 @@
                 "open_issues": 31,
                 "owner": "guojiajeremy",
                 "repo": "Dinomaly",
-                "stars": 556,
+                "stars": 557,
                 "topics": [
                   "anomaly-detection"
                 ]
@@ -10160,7 +10160,7 @@
             "open_issues": 5,
             "owner": "InsulatorData",
             "repo": "InsulatorDataSet",
-            "stars": 368,
+            "stars": 369,
             "topics": []
           },
           "first_seen": "2026-08-28T17:30:13.771Z"
@@ -10878,7 +10878,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T15:20:37.486Z",
+    "last_updated": "2026-11-28T14:21:45.582Z",
     "original_repository_info": {
       "archived": false,
       "description": "Paper list and datasets for industrial image anomaly/defect detection (updating). 工业异常/瑕疵检测论文及数据集检索库(持续更新)。",
@@ -10890,7 +10890,7 @@
       "open_issues": 1,
       "owner": "M-3LAB",
       "repo": "awesome-industrial-anomaly-detection",
-      "stars": 3871,
+      "stars": 3873,
       "topics": [
         "anomaly-detection",
         "anomaly-segmentation",
