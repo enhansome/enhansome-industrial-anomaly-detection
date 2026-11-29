@@ -68,7 +68,7 @@
             "open_issues": 2,
             "owner": "jam-cc",
             "repo": "MMAD",
-            "stars": 282,
+            "stars": 283,
             "topics": []
           },
           "first_seen": "2026-08-28T17:30:13.771Z"
@@ -336,7 +336,7 @@
             "open_issues": 84,
             "owner": "amazon-science",
             "repo": "patchcore-inspection",
-            "stars": 1460,
+            "stars": 1462,
             "topics": []
           },
           "first_seen": "2026-08-28T17:30:13.771Z"
@@ -856,7 +856,7 @@
             "open_issues": 110,
             "owner": "open-edge-platform",
             "repo": "anomalib",
-            "stars": 6436,
+            "stars": 6438,
             "topics": [
               "anomaly-detection",
               "anomaly-localization",
@@ -934,7 +934,7 @@
             "open_issues": 2,
             "owner": "jam-cc",
             "repo": "MMAD",
-            "stars": 282,
+            "stars": 283,
             "topics": []
           },
           "first_seen": "2026-08-28T17:30:13.771Z"
@@ -1491,7 +1491,7 @@
                 "open_issues": 2,
                 "owner": "CLendering",
                 "repo": "SubspaceAD",
-                "stars": 297,
+                "stars": 298,
                 "topics": []
               },
               "first_seen": "2026-08-28T17:30:13.771Z"
@@ -1537,7 +1537,7 @@
                 "open_issues": 0,
                 "owner": "7HHHHH",
                 "repo": "VisualAD",
-                "stars": 148,
+                "stars": 149,
                 "topics": []
               },
               "first_seen": "2026-08-28T17:30:13.771Z"
@@ -3135,7 +3135,7 @@
             "open_issues": 110,
             "owner": "open-edge-platform",
             "repo": "anomalib",
-            "stars": 6436,
+            "stars": 6438,
             "topics": [
               "anomaly-detection",
               "anomaly-localization",
@@ -3164,7 +3164,7 @@
             "open_issues": 30,
             "owner": "Jingkang50",
             "repo": "OpenOOD",
-            "stars": 1094,
+            "stars": 1095,
             "topics": [
               "anomaly-detection",
               "novelty-detection",
@@ -3192,7 +3192,7 @@
             "open_issues": 1,
             "owner": "sundyCoder",
             "repo": "DEye",
-            "stars": 885,
+            "stars": 886,
             "topics": []
           },
           "first_seen": "2026-08-28T17:30:13.771Z"
@@ -4121,7 +4121,7 @@
                     "open_issues": 84,
                     "owner": "amazon-science",
                     "repo": "patchcore-inspection",
-                    "stars": 1460,
+                    "stars": 1462,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T17:30:13.771Z"
@@ -4213,7 +4213,7 @@
                     "open_issues": 0,
                     "owner": "wogur110",
                     "repo": "PNI_anomaly_detection",
-                    "stars": 71,
+                    "stars": 72,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T17:30:13.771Z"
@@ -5446,7 +5446,7 @@
                     "open_issues": 3,
                     "owner": "mala-lab",
                     "repo": "deviation-network-image",
-                    "stars": 90,
+                    "stars": 89,
                     "topics": [
                       "anomaly-detection",
                       "deep-learning",
@@ -9392,7 +9392,7 @@
                 "open_issues": 2,
                 "owner": "jam-cc",
                 "repo": "MMAD",
-                "stars": 282,
+                "stars": 283,
                 "topics": []
               },
               "first_seen": "2026-08-28T17:30:13.771Z"
@@ -10181,7 +10181,7 @@
             "open_issues": 2,
             "owner": "jam-cc",
             "repo": "MMAD",
-            "stars": 282,
+            "stars": 283,
             "topics": []
           },
           "first_seen": "2026-08-28T17:30:13.771Z"
@@ -10244,7 +10244,7 @@
             "open_issues": 0,
             "owner": "andreluizbvs",
             "repo": "InsPLAD",
-            "stars": 187,
+            "stars": 188,
             "topics": [
               "ai",
               "anomaly-detection",
@@ -10878,7 +10878,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T14:21:45.582Z",
+    "last_updated": "2026-11-29T14:24:38.947Z",
     "original_repository_info": {
       "archived": false,
       "description": "Paper list and datasets for industrial image anomaly/defect detection (updating). 工业异常/瑕疵检测论文及数据集检索库(持续更新)。",
