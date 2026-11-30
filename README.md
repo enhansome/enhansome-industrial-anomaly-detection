@@ -20,7 +20,7 @@ Keywords: anomaly detection, anomaly segmentation, industrial image, defect dete
 
 🔥🔥🔥 We have released AD-Copilot, an end-to-end trained MLLM for industrial anomaly detection. Most impressively, AD-Copilot surpasses humans on real industrial inspection tasks! Try it at [\[Code\]](https://github.com/jam-cc/AD-Copilot) ⭐ 74 | 🐛 5 | 🌐 Python | 📅 2026-04-25[\[Demo\]](https://huggingface.co/spaces/jiang-cc/AD-Copilot)
 
-🔥🔥🔥 How well are current MLLMs performing as industrial quality inspectors? Which MLLM performs best in industrial anomaly detection? Please refer to our recent research. [\[ICLR 2025\]](https://arxiv.org/abs/2410.09453)[\[Github\]](https://github.com/jam-cc/MMAD) ⭐ 283 | 🐛 2 | 🌐 Python | 📅 2026-10-23
+🔥🔥🔥 How well are current MLLMs performing as industrial quality inspectors? Which MLLM performs best in industrial anomaly detection? Please refer to our recent research. [\[ICLR 2025\]](https://arxiv.org/abs/2410.09453)[\[Github\]](https://github.com/jam-cc/MMAD) ⭐ 284 | 🐛 1 | 🌐 Python | 📅 2026-10-23
 
 🔥🔥🔥 We compare different types of anomaly synthesis methods in detail. Welcome to make comments.
 
@@ -28,7 +28,7 @@ ASBench: Image Anomalies Synthesis Benchmark for Anomaly Detection [\[paper\]](h
 
 A Survey on Industrial Anomalies Synthesis [\[paper\]](https://arxiv.org/abs/2502.16412)[\[github\]](https://github.com/M-3LAB/awesome-anomaly-synthesis) ⭐ 83 | 🐛 0 | 📅 2026-11-24
 
-🔥🔥🔥 3D Anomaly Detection: Approaches, Benchmark, Challenges, and Prospects for Intelligent Manufacturing [\[paper\]](https://www.researchsquare.com/article/rs-11314110/v1) [\[github\]](https://github.com/M-3LAB/awesome-3d-anomaly-detection) ⭐ 155 | 🐛 0 | 📅 2026-11-27
+🔥🔥🔥 3D Anomaly Detection: Approaches, Benchmark, Challenges, and Prospects for Intelligent Manufacturing [\[paper\]](https://www.researchsquare.com/article/rs-11314110/v1) [\[github\]](https://github.com/M-3LAB/awesome-3d-anomaly-detection) ⭐ 156 | 🐛 0 | 📅 2026-11-29
 
 ***
 
@@ -100,7 +100,7 @@ A Survey on Industrial Anomalies Synthesis [\[paper\]](https://arxiv.org/abs/250
 | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :-----: | :--: | :------------------------------------------------------------------------------------------------------------------------------------: | :--------------------------------------------: |
 | ![Star](https://img.shields.io/github/stars/sgstq0811/VerdictAD-Jev-AD.svg?style=social\&label=Star) <br> [**VerdictAD: Few-Shot Anomaly Detection via Decision-Guided Refinement**](https://arxiv.org/abs/2611.02654) <br>                                                                                                                                                                   |  arXiv  | 2026 |                   [Github](https://github.com/sgstq0811/VerdictAD-Jev-AD) ⭐ 19 \| 🐛 0 \| 🌐 Python \| 📅 2026-11-18                   |            Few-Shot, Typed Decision            |
 | ![Star](https://img.shields.io/github/stars/hq-deng/RD4AD.svg?style=social\&label=Star) <br> [**Anomaly Detection via Reverse Distillation from One-Class Embedding**](https://openaccess.thecvf.com/content/CVPR2022/html/Deng_Anomaly_Detection_via_Reverse_Distillation_From_One-Class_Embedding_CVPR_2022_paper.html) <br>                                                                |   CVPR  | 2022 |                         [Github](https://github.com/hq-deng/RD4AD) ⭐ 261 \| 🐛 21 \| 🌐 Python \| 📅 2023-06-23                        |                 Teacher-Student                |
-| ![Star](https://img.shields.io/github/stars/guojiajeremy/Dinomaly.svg?style=social\&label=Star) <br> [**Dinomaly: The Less Is More Philosophy in Multi-Class Unsupervised Anomaly Detection**](https://openaccess.thecvf.com/content/CVPR2025/html/Guo_Dinomaly_The_Less_Is_More_Philosophy_in_Multi-Class_Unsupervised_Anomaly_CVPR_2025_paper.html) <br>                                    |   CVPR  | 2025 |                     [Github](https://github.com/guojiajeremy/Dinomaly) ⭐ 557 \| 🐛 31 \| 🌐 Python \| 📅 2026-09-17                    |               Multi-Class Unified              |
+| ![Star](https://img.shields.io/github/stars/guojiajeremy/Dinomaly.svg?style=social\&label=Star) <br> [**Dinomaly: The Less Is More Philosophy in Multi-Class Unsupervised Anomaly Detection**](https://openaccess.thecvf.com/content/CVPR2025/html/Guo_Dinomaly_The_Less_Is_More_Philosophy_in_Multi-Class_Unsupervised_Anomaly_CVPR_2025_paper.html) <br>                                    |   CVPR  | 2025 |                     [Github](https://github.com/guojiajeremy/Dinomaly) ⭐ 556 \| 🐛 31 \| 🌐 Python \| 📅 2026-09-17                    |               Multi-Class Unified              |
 | ![Star](https://img.shields.io/github/stars/guojiajeremy/Dinomaly2.svg?style=social\&label=Star) <br> [**One Dinomaly2 Detect Them All: A Unified Framework for Full-Spectrum Unsupervised Anomaly Detection**](https://arxiv.org/abs/2510.17611) <br>                                                                                                                                        |  Arxiv  | 2025 |                     [Github](https://github.com/guojiajeremy/Dinomaly2) ⭐ 148 \| 🐛 6 \| 🌐 Python \| 📅 2026-11-03                    | Multi-Class, Multi-View, Multi-Modal, Few-shot |
 | ![Star](https://img.shields.io/github/stars/tientrandinh/Revisiting-Reverse-Distillation.svg?style=social\&label=Star) <br> [**Revisiting Reverse Distillation for Anomaly Detection**](https://openaccess.thecvf.com/content/CVPR2023/html/Tien_Revisiting_Reverse_Distillation_for_Anomaly_Detection_CVPR_2023_paper.html) <br>                                                             |   CVPR  | 2023 |          [Github](https://github.com/tientrandinh/Revisiting-Reverse-Distillation) ⭐ 172 \| 🐛 9 \| 🌐 Python \| 📅 2023-12-28         |                 Teacher-Student                |
 | ![Star](https://img.shields.io/github/stars/DonaldRR/SimpleNet.svg?style=social\&label=Star) <br> [**SimpleNet: A Simple Network for Image Anomaly Detection and Localization**](https://openaccess.thecvf.com/content/CVPR2023/html/Liu_SimpleNet_A_Simple_Network_for_Image_Anomaly_Detection_and_Localization_CVPR_2023_paper.html) <br>                                                   |   CVPR  | 2023 |                      [Github](https://github.com/DonaldRR/SimpleNet) ⭐ 610 \| 🐛 30 \| 🌐 Python \| 📅 2024-08-12                      |            One-Class-Classification            |
@@ -109,7 +109,7 @@ A Survey on Industrial Anomalies Synthesis [\[paper\]](https://arxiv.org/abs/250
 | ![Star](https://img.shields.io/github/stars/vitjanz/draem.svg?style=social\&label=Star) <br> [**Draem-a discriminatively trained reconstruction embedding for surface anomaly detection**](https://openaccess.thecvf.com/content/ICCV2021/html/Zavrtanik_DRAEM_-_A_Discriminatively_Trained_Reconstruction_Embedding_for_Surface_Anomaly_ICCV_2021_paper.html) <br>                           |   ICCV  | 2021 |                         [Github](https://github.com/vitjanz/draem) ⭐ 301 \| 🐛 18 \| 🌐 Python \| 📅 2023-01-02                        |              Reconstruction-based              |
 | ![Star](https://img.shields.io/github/stars/VitjanZ/DSR_anomaly_detection.svg?style=social\&label=Star) <br> [**DSR: A dual subspace re-projection network for surface anomaly detection**](https://link.springer.com/chapter/10.1007/978-3-031-19821-2_31) <br>                                                                                                                              |   ECCV  | 2022 |                  [Github](https://github.com/VitjanZ/DSR_anomaly_detection) ⭐ 57 \| 🐛 4 \| 🌐 Python \| 📅 2022-07-18                 |              Reconstruction-based              |
 | ![Star](https://img.shields.io/github/stars/zhangzjn/ocr-gan.svg?style=social\&label=Star) <br> [**Omni-frequency Channel-selection Representations for Unsupervised Anomaly Detection**](https://ieeexplore.ieee.org/abstract/document/10192551/) <br>                                                                                                                                       |   TIP   | 2023 |                        [Github](https://github.com/zhangzjn/ocr-gan) ⭐ 54 \| 🐛 4 \| 🌐 Python \| 📅 2022-07-14                        |              Reconstruction-based              |
-| ![Star](https://img.shields.io/github/stars/cnulab/RealNet.svg?style=social\&label=Star) <br> [**RealNet: A Feature Selection Network with Realistic Synthetic Anomaly for Anomaly Detection**](https://arxiv.org/abs/2403.05897) <br>                                                                                                                                                        |   CVPR  | 2024 |                        [Github](https://github.com/cnulab/RealNet) ⭐ 424 \| 🐛 79 \| 🌐 Python \| 📅 2025-02-12                        |              Reconstruction-based              |
+| ![Star](https://img.shields.io/github/stars/cnulab/RealNet.svg?style=social\&label=Star) <br> [**RealNet: A Feature Selection Network with Realistic Synthetic Anomaly for Anomaly Detection**](https://arxiv.org/abs/2403.05897) <br>                                                                                                                                                        |   CVPR  | 2024 |                        [Github](https://github.com/cnulab/RealNet) ⭐ 423 \| 🐛 79 \| 🌐 Python \| 📅 2025-02-12                        |              Reconstruction-based              |
 | ![Star](https://img.shields.io/github/stars/MediaBrain-SJTU/RegAD.svg?style=social\&label=Star) <br> [**Registration based few-shot anomaly detection**](https://link.springer.com/chapter/10.1007/978-3-031-20053-3_18) <br>                                                                                                                                                                 |   ECCV  | 2022 |                     [Github](https://github.com/MediaBrain-SJTU/RegAD) ⭐ 324 \| 🐛 14 \| 🌐 Python \| 📅 2022-09-07                    |                    Few Shot                    |
 | ![Star](https://img.shields.io/github/stars/CASIA-IVA-Lab/AnomalyGPT.svg?style=social\&label=Star) <br> [**AnomalyGPT: Detecting Industrial Anomalies using Large Vision-Language Models**](https://arxiv.org/abs/2308.15366) <br>                                                                                                                                                            |   AAAI  | 2024 |                  [Github](https://github.com/CASIA-IVA-Lab/AnomalyGPT) ⭐ 1,157 \| 🐛 61 \| 🌐 Python \| 📅 2023-12-20                  |                    Few Shot                    |
 | ![Star](https://img.shields.io/github/stars/jam-cc/AD-Copilot.svg?style=social\&label=Star) <br> [**AD-Copilot: A Vision-Language Assistant for Industrial Anomaly Detection via Visual In-context Comparison**](https://arxiv.org/abs/2603.13779) <br>                                                                                                                                       |  arxiv  | 2026 |                        [Github](https://github.com/jam-cc/AD-Copilot) ⭐ 74 \| 🐛 5 \| 🌐 Python \| 📅 2026-04-25                       |                      MLLM                      |
@@ -133,10 +133,10 @@ A Survey on Industrial Anomalies Synthesis [\[paper\]](https://arxiv.org/abs/250
 
 | Title                                                                                                                                                                                                                                                                                 | Venue | Date |                                                   Code                                                   |   topic   |
 | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | :---: | :--: | :------------------------------------------------------------------------------------------------------: | :-------: |
-| ![Star](https://img.shields.io/github/stars/open-edge-platform/anomalib.svg?style=social\&label=Star) <br> [**Anomalib: A Deep Learning Library for Anomaly Detection**](https://ieeexplore.ieee.org/abstract/document/9897283/) <br>                                                 |  ICIP | 2022 | [Github](https://github.com/open-edge-platform/anomalib) ⭐ 6,438 \| 🐛 110 \| 🌐 Python \| 📅 2026-11-27 | Benchmark |
+| ![Star](https://img.shields.io/github/stars/open-edge-platform/anomalib.svg?style=social\&label=Star) <br> [**Anomalib: A Deep Learning Library for Anomaly Detection**](https://ieeexplore.ieee.org/abstract/document/9897283/) <br>                                                 |  ICIP | 2022 | [Github](https://github.com/open-edge-platform/anomalib) ⭐ 6,441 \| 🐛 114 \| 🌐 Python \| 📅 2026-11-30 | Benchmark |
 | ![Star](https://img.shields.io/github/stars/M-3LAB/open-iad.svg?style=social\&label=Star) <br> [**IM-IAD: Industrial Image Anomaly Detection Benchmark in Manufacturing**](https://arxiv.org/abs/2301.13359) <br>                                                                     |  TCYB | 2024 |         [Github](https://github.com/M-3LAB/open-iad) ⭐ 172 \| 🐛 3 \| 🌐 Python \| 📅 2025-02-20         | Benchmark |
 | ![Star](https://img.shields.io/github/stars/zhangzjn/ader.svg?style=social\&label=Star) <br> [**ADer: A Comprehensive Benchmark for Multi-class Visual Anomaly Detection**](http://arxiv.org/pdf/2406.03262v1) <br>                                                                   | arxiv | 2024 |          [Github](https://github.com/zhangzjn/ader) ⭐ 353 \| 🐛 39 \| 🌐 Python \| 📅 2025-01-29         | Benchmark |
-| ![Star](https://img.shields.io/github/stars/jam-cc/MMAD.svg?style=social\&label=Star) <br> [**MMAD: The First-Ever Comprehensive Benchmark for Multimodal Large Language Models in Industrial Anomaly Detection**](https://arxiv.org/abs/2410.09453) <br>                             |  ICLR | 2025 |           [Github](https://github.com/jam-cc/MMAD) ⭐ 283 \| 🐛 2 \| 🌐 Python \| 📅 2026-10-23           | Benchmark |
+| ![Star](https://img.shields.io/github/stars/jam-cc/MMAD.svg?style=social\&label=Star) <br> [**MMAD: The First-Ever Comprehensive Benchmark for Multimodal Large Language Models in Industrial Anomaly Detection**](https://arxiv.org/abs/2410.09453) <br>                             |  ICLR | 2025 |           [Github](https://github.com/jam-cc/MMAD) ⭐ 284 \| 🐛 1 \| 🌐 Python \| 📅 2026-10-23           | Benchmark |
 | ![Star](https://img.shields.io/github/stars/en-research/RobustMAD.svg?style=social\&label=Star) <br> [**RobustMAD: Evaluating Real-World Robustness of Multimodal Small Language Models for Deployable Anomaly Detection Assistants**](https://openreview.net/pdf?id=skrA9UYNIZ) <br> |  TMLR | 2026 |       [Github](https://github.com/en-research/RobustMAD) ⭐ 7 \| 🐛 1 \| 🌐 Python \| 📅 2026-08-13       | Benchmark |
 
 # Recent research [\[survey\]](https://www.preprints.org/manuscript/202606.0719)
@@ -148,7 +148,7 @@ A Survey on Industrial Anomalies Synthesis [\[paper\]](https://arxiv.org/abs/250
 ## NeurIPS 2026
 
 * Beyond Normal References: Discriminative Few-Shot Anomaly Detection [\[NeurIPS 2026\]](https://arxiv.org/abs/2605.23231)[\[code\]](https://github.com/mala-lab/IDEAL) ⭐ 11 | 🐛 2 | 🌐 Python | 📅 2026-09-30
-* Towards Generalizable 3D Anomaly Detection via Relational Inconsistency Modeling [\[NeurIPS 2026\]](https://arxiv.org/abs/2609.35059)[\[code\]](https://github.com/VisualScienceLab-KHU/GRIM) ⭐ 1 | 🐛 2 | 📅 2026-09-27
+* Towards Generalizable 3D Anomaly Detection via Relational Inconsistency Modeling [\[NeurIPS 2026\]](https://arxiv.org/abs/2609.35059)[\[code\]](https://github.com/VisualScienceLab-KHU/GRIM) ⭐ 2 | 🐛 2 | 🌐 Python | 📅 2026-11-29
 * TED: Text-Axis Evidence Decomposition for Prompted Anomaly Localization [\[NeurIPS 2026 Poster\]](https://arxiv.org/abs/2609.39033)[\[code\]](https://github.com/barraki72268-sketch/TED-Text-Axis-Evidence-Decomposition-for-Prompted-Anomaly-Localization) ⭐ 0 | 🐛 1 | 🌐 Python | 📅 2026-11-26
 * UniDG: Unified Defect Generation via Defect-Context Editing [\[NeurIPS 2026\]](https://arxiv.org/abs/2604.08915)[\[code\]](https://github.com/RetoFan233/UniDG)
 
@@ -196,8 +196,8 @@ A Survey on Industrial Anomalies Synthesis [\[paper\]](https://arxiv.org/abs/250
 
 ## CVPR 2026
 
-* SubspaceAD: Training-Free Few-Shot Anomaly Detection via Subspace Modeling [\[CVPR 2026\]](https://arxiv.org/abs/2602.23013)[\[code\]](https://github.com/CLendering/SubspaceAD) ⭐ 298 | 🐛 2 | 🌐 Python | 📅 2026-08-17
-* UniMMAD: Unified Multi-Modal and Multi-Class Anomaly Detection via MoE-Driven Feature Decompression [\[CVPR 2026\]](https://arxiv.org/abs/2509.25934)[\[code\]](https://github.com/yuanzhao-CVLAB/UniMMAD) ⭐ 250 | 🐛 4 | 🌐 Python | 📅 2026-10-28
+* SubspaceAD: Training-Free Few-Shot Anomaly Detection via Subspace Modeling [\[CVPR 2026\]](https://arxiv.org/abs/2602.23013)[\[code\]](https://github.com/CLendering/SubspaceAD) ⭐ 299 | 🐛 2 | 🌐 Python | 📅 2026-08-17
+* UniMMAD: Unified Multi-Modal and Multi-Class Anomaly Detection via MoE-Driven Feature Decompression [\[CVPR 2026\]](https://arxiv.org/abs/2509.25934)[\[code\]](https://github.com/yuanzhao-CVLAB/UniMMAD) ⭐ 251 | 🐛 4 | 🌐 Python | 📅 2026-10-28
 * VisualAD: Language-Free Zero-Shot Anomaly Detection via Vision Transformer [\[CVPR 2026\]](https://arxiv.org/abs/2603.07952)[\[code\]](https://github.com/7HHHHH/VisualAD) ⭐ 149 | 🐛 0 | 🌐 Python | 📅 2026-09-08
 * One-to-More: High-Fidelity Training-Free Anomaly Generation with Attention Control [\[CVPR 2026\]](https://arxiv.org/abs/2603.18093)[\[code\]](https://github.com/echrao/O2MAG) ⭐ 90 | 🐛 8 | 🌐 Jupyter Notebook | 📅 2026-03-26
 * AnomalyVFM -- Transforming Vision Foundation Models into Zero-Shot Anomaly Detectors [\[CVPR 2026\]](https://arxiv.org/abs/2601.20524)[\[code\]](https://github.com/MaticFuc/AnomalyVFM) ⭐ 82 | 🐛 2 | 🌐 Python | 📅 2026-04-21
@@ -237,7 +237,7 @@ A Survey on Industrial Anomalies Synthesis [\[paper\]](https://arxiv.org/abs/250
 
 ## ICLR 2026
 
-* Foundation Visual Encoders Are Secretly Few-Shot Anomaly Detectors [\[ICLR 2026\]](https://arxiv.org/abs/2510.01934)[\[code\]](https://github.com/ymxlzgy/FoundAD) ⭐ 112 | 🐛 5 | 🌐 Python | 📅 2026-09-12
+* Foundation Visual Encoders Are Secretly Few-Shot Anomaly Detectors [\[ICLR 2026\]](https://arxiv.org/abs/2510.01934)[\[code\]](https://github.com/ymxlzgy/FoundAD) ⭐ 113 | 🐛 5 | 🌐 Python | 📅 2026-09-12
 * MRAD: Zero-Shot Anomaly Detection with Memory-Driven Retrieval [\[ICLR 2026\]](https://openreview.net/forum?id=TQkFiW3AEX)[\[code\]](https://github.com/CROVO1026/MRAD) ⭐ 57 | 🐛 4 | 🌐 Python | 📅 2026-03-13
 * MRAD: Zero-Shot Anomaly Detection with Memory-Driven Retrieval [\[ICLR 2026\]](https://arxiv.org/abs/2602.00522)
 * PIRN: Prototypical-based Intra-modal Reconstruction with Normality Communication for Multi-modal Anomaly Detection [\[ICLR 2026\]](https://openreview.net/forum?id=7L7kmHHfgf)
@@ -328,7 +328,7 @@ A Survey on Industrial Anomalies Synthesis [\[paper\]](https://arxiv.org/abs/250
 
 ## CVPR 2025
 
-* Dinomaly: The Less is More Philosophy in Multi-Class Unsupervised Anomaly Detection [\[CVPR 2025\]](https://arxiv.org/abs/2405.14325)[\[code\]](https://github.com/guojiajeremy/Dinomaly) ⭐ 557 | 🐛 31 | 🌐 Python | 📅 2026-09-17
+* Dinomaly: The Less is More Philosophy in Multi-Class Unsupervised Anomaly Detection [\[CVPR 2025\]](https://arxiv.org/abs/2405.14325)[\[code\]](https://github.com/guojiajeremy/Dinomaly) ⭐ 556 | 🐛 31 | 🌐 Python | 📅 2026-09-17
 * Exploring Intrinsic Normal Prototypes within a Single Image for Universal Anomaly Detection [\[CVPR 2025\]](https://arxiv.org/abs/2503.02424)[\[code\]](https://github.com/luow23/INP-Former) ⭐ 337 | 🐛 45 | 🌐 Python | 📅 2026-05-26
 * Anomaly Anything: Promptable Unseen Visual Anomaly Generation [\[CVPR 2025\]](https://arxiv.org/abs/2406.01078)[\[code\]](https://github.com/EPFL-IMOS/AnomalyAny) ⭐ 310 | 🐛 14 | 🌐 Jupyter Notebook | 📅 2025-06-30
 * AA-CLIP: Enhancing Zero-shot Anomaly Detection via Anomaly-Aware CLIP [\[CVPR 2025\]](https://arxiv.org/pdf/2503.06661)[\[code\]](https://github.com/Mwxinnn/AA-CLIP) ⭐ 276 | 🐛 30 | 🌐 Python | 📅 2025-05-26
@@ -595,7 +595,7 @@ Recent developments in industrial anomaly detection have reshaped method categor
 
 # Related Survey, Benchmark, and Framework
 
-* Anomalib: A Deep Learning Library for Anomaly Detection [\[ICIP 2022\]](https://ieeexplore.ieee.org/abstract/document/9897283/)[\[code\]](https://github.com/open-edge-platform/anomalib) ⭐ 6,438 | 🐛 110 | 🌐 Python | 📅 2026-11-27
+* Anomalib: A Deep Learning Library for Anomaly Detection [\[ICIP 2022\]](https://ieeexplore.ieee.org/abstract/document/9897283/)[\[code\]](https://github.com/open-edge-platform/anomalib) ⭐ 6,441 | 🐛 114 | 🌐 Python | 📅 2026-11-30
 * OpenOOD: Benchmarking Generalized Out-of-Distribution Detection [\[NeurIPS2022v1\]](https://openreview.net/pdf?id=gT6j4_tskUt)[\[2024v1.5\]](https://arxiv.org/abs/2306.09301)[\[github page\]](https://github.com/Jingkang50/OpenOOD) ⭐ 1,095 | 🐛 30 | 🌐 Python | 📅 2026-11-26
 * A Deep Learning-based Software for Manufacturing Defect Inspection [\[TII 2017\]](https://ieeexplore.ieee.org/document/9795891)[\[code\]](https://github.com/sundyCoder/DEye) ⭐ 886 | 🐛 1 | 🌐 C++ | 📅 2023-03-14
 * IM-IAD: Industrial Image Anomaly Detection Benchmark in Manufacturing [\[TCYB 2024\]](https://arxiv.org/abs/2301.13359)[\[code\]](https://github.com/M-3LAB/open-iad) ⭐ 172 | 🐛 3 | 🌐 Python | 📅 2025-02-20[\[中文\]](https://blog.csdn.net/m0_63828250/article/details/136891730)
@@ -746,7 +746,7 @@ Recent developments in industrial anomaly detection have reshaped method categor
 ### 2.1.5 Vison Language AD
 
 * AnomalyGPT: Detecting Industrial Anomalies using Large Vision-Language Models [\[AAAI 2024\]](https://arxiv.org/abs/2308.15366)[\[code\]](https://github.com/CASIA-IVA-Lab/AnomalyGPT) ⭐ 1,157 | 🐛 61 | 🌐 Python | 📅 2023-12-20[\[project page\]](https://anomalygpt.github.io/)
-* AnomalyCLIP: Object-agnostic Prompt Learning for Zero-shot Anomaly Detection [\[ICLR 2024\]](https://openreview.net/forum?id=buC4E91xZE)[\[code\]](https://github.com/zqhang/AnomalyCLIP) ⭐ 683 | 🐛 76 | 🌐 Python | 📅 2025-07-08
+* AnomalyCLIP: Object-agnostic Prompt Learning for Zero-shot Anomaly Detection [\[ICLR 2024\]](https://openreview.net/forum?id=buC4E91xZE)[\[code\]](https://github.com/zqhang/AnomalyCLIP) ⭐ 684 | 🐛 76 | 🌐 Python | 📅 2025-07-08
 * PromptAD: Learning Prompts with only Normal Samples for Few-Shot Anomaly Detection [\[CVPR 2024\]](https://arxiv.org/abs/2404.05231)[\[code\]](https://github.com/FuNz-0/PromptAD) ⭐ 214 | 🐛 34 | 🌐 Python | 📅 2024-09-01
 * MultiADS: Defect-aware Supervision for Multi-type Anomaly Detection and Segmentation in Zero-Shot Learning [\[ICCV 2025\]](https://arxiv.org/abs/2504.06740)[\[code\]](https://github.com/boschresearch/MultiADS) ⭐ 73 | 🐛 3 | 🌐 Python | 📅 2026-08-28
 * AnoVL: Adapting Vision-Language Models for Unified Zero-shot Anomaly Localization [\[2023\]](https://arxiv.org/abs/2308.15939)[\[code\]](https://github.com/hq-deng/AnoVL) ⭐ 58 | 🐛 9 | 🌐 Python | 📅 2023-09-07
@@ -781,7 +781,7 @@ Recent developments in industrial anomaly detection have reshaped method categor
 
 ### 2.2.1 Autoencoder (AE)
 
-* RealNet: A Feature Selection Network with Realistic Synthetic Anomaly for Anomaly Detection [\[CVPR 2024\]](https://arxiv.org/abs/2403.05897)[\[code\]](https://github.com/cnulab/RealNet) ⭐ 424 | 🐛 79 | 🌐 Python | 📅 2025-02-12
+* RealNet: A Feature Selection Network with Realistic Synthetic Anomaly for Anomaly Detection [\[CVPR 2024\]](https://arxiv.org/abs/2403.05897)[\[code\]](https://github.com/cnulab/RealNet) ⭐ 423 | 🐛 79 | 🌐 Python | 📅 2025-02-12
 * Draem-a discriminatively trained reconstruction embedding for surface anomaly detection [\[ICCV 2021\]](http://arxiv.org/pdf/2108.07610)[\[code\]](https://github.com/vitjanz/draem) ⭐ 301 | 🐛 18 | 🌐 Python | 📅 2023-01-02
 * Self-supervised predictive convolutional attentive block for anomaly detection [\[CVPR 2022 oral\]](http://arxiv.org/pdf/2111.09099)[\[code\]](https://github.com/ristea/sspcab) ⭐ 163 | 🐛 11 | 🌐 Python | 📅 2023-04-20
 * Natural Synthetic Anomalies for Self-supervised Anomaly Detection and Localization [\[ECCV 2022\]](https://arxiv.org/pdf/2109.15222.pdf)[\[code\]](https://github.com/hmsch/natural-synthetic-anomalies) ⭐ 75 | 🐛 1 | 🌐 Jupyter Notebook | 📅 2023-04-20
@@ -949,7 +949,7 @@ Recent developments in industrial anomaly detection have reshaped method categor
 ### Zero-Shot AD
 
 * Segment Any Anomaly without Training via Hybrid Prompt Regularization [\[2023\]](https://arxiv.org/abs/2305.10724) [\[code\]](https://github.com/caoyunkang/GroundedSAM-zero-shot-anomaly-detection) ⭐ 837 | 🐛 12 | 🌐 Jupyter Notebook | 📅 2025-02-22
-* AnomalyCLIP: Object-agnostic Prompt Learning for Zero-shot Anomaly Detection [\[ICLR 2024\]](https://openreview.net/forum?id=buC4E91xZE)[\[code\]](https://github.com/zqhang/AnomalyCLIP) ⭐ 683 | 🐛 76 | 🌐 Python | 📅 2025-07-08
+* AnomalyCLIP: Object-agnostic Prompt Learning for Zero-shot Anomaly Detection [\[ICLR 2024\]](https://openreview.net/forum?id=buC4E91xZE)[\[code\]](https://github.com/zqhang/AnomalyCLIP) ⭐ 684 | 🐛 76 | 🌐 Python | 📅 2025-07-08
 * MuSc: Zero-Shot Industrial Anomaly Classification and Segmentation with Mutual Scoring of the Unlabeled Images[\[ICLR 2024\]](https://openreview.net/forum?id=AHgc5SMdtd)[\[code\]](https://github.com/xrli-U/MuSc) ⭐ 437 | 🐛 33 | 🌐 Python | 📅 2026-04-25[\[2025 v2\]](https://arxiv.org/abs/2511.10047)
 * MuSc-V2: Zero-Shot Multimodal Industrial Anomaly Classification and Segmentation with Mutual Scoring of Unlabeled Samples [\[TPAMI 2026\]](https://arxiv.org/abs/2511.10047)[\[code\]](https://github.com/HUST-SLOW/MuSc-V2) ⭐ 327 | 🐛 4 | 🌐 Python | 📅 2026-05-14
 * AdaCLIP: Adapting CLIP with Hybrid Learnable Prompts for Zero-Shot Anomaly Detection [\[ECCV 2024\]](https://arxiv.org/abs/2407.15795)[\[code\]](https://github.com/caoyunkang/AdaCLIP) ⭐ 319 | 🐛 38 | 🌐 Python | 📅 2025-07-07
@@ -1014,8 +1014,8 @@ Recent developments in industrial anomaly detection have reshaped method categor
 * PromptAD: Learning Prompts with only Normal Samples for Few-Shot Anomaly Detection [\[CVPR 2024\]](https://arxiv.org/abs/2404.05231)[\[code\]](https://github.com/FuNz-0/PromptAD) ⭐ 214 | 🐛 34 | 🌐 Python | 📅 2024-09-01
 * InCTRL: Toward Generalist Anomaly Detection via In-context Residual Learning with Few-shot Sample Prompts [\[CVPR 2024\]](https://arxiv.org/abs/2403.06495)[\[code\]](https://github.com/mala-lab/InCTRL) ⭐ 203 | 🐛 7 | 🌐 Python | 📅 2026-09-29
 * SeaS: Few-shot Industrial Anomaly Image Generation with Separation and Sharing Fine-tuning [\[ICCV 2025\]](https://arxiv.org/pdf/2410.14987)[\[code\]](https://github.com/HUST-SLOW/SeaS) ⭐ 168 | 🐛 21 | 🌐 Python | 📅 2025-08-04
-* Foundation Visual Encoders Are Secretly Few-Shot Anomaly Detectors [\[2025\]](https://arxiv.org/abs/2510.01934)[\[code\]](https://github.com/ymxlzgy/FoundAD) ⭐ 112 | 🐛 5 | 🌐 Python | 📅 2026-09-12
-* Foundation Visual Encoders Are Secretly Few-Shot Anomaly Detectors [\[ICLR 2026\]](https://arxiv.org/abs/2510.01934)[\[code\]](https://github.com/ymxlzgy/FoundAD) ⭐ 112 | 🐛 5 | 🌐 Python | 📅 2026-09-12
+* Foundation Visual Encoders Are Secretly Few-Shot Anomaly Detectors [\[2025\]](https://arxiv.org/abs/2510.01934)[\[code\]](https://github.com/ymxlzgy/FoundAD) ⭐ 113 | 🐛 5 | 🌐 Python | 📅 2026-09-12
+* Foundation Visual Encoders Are Secretly Few-Shot Anomaly Detectors [\[ICLR 2026\]](https://arxiv.org/abs/2510.01934)[\[code\]](https://github.com/ymxlzgy/FoundAD) ⭐ 113 | 🐛 5 | 🌐 Python | 📅 2026-09-12
 * MetaUAS: Universal Anomaly Segmentation with One-Prompt Meta-Learning [\[NeurIPS 2024\]](https://arxiv.org/abs/2505.09265)[\[code\]](https://github.com/gaobb/MetaUAS) ⭐ 100 | 🐛 5 | 🌐 Python | 📅 2026-02-07
 * Learning to Detect Multi-class Anomalies with Just One Normal Image Prompt [\[ECCV 2024\]](https://arxiv.org/abs/2505.09264)[\[code\]](https://github.com/gaobb/OneNIP) ⭐ 80 | 🐛 2 | 🌐 Python | 📅 2026-01-18
 * Optimizing PatchCore for Few/many-shot Anomaly Detection [\[2023\]](https://arxiv.org/abs/2307.10792)[\[code\]](https://github.com/scortexio/patchcore-few-shot/) ⭐ 68 | 🐛 2 | 🌐 Python | 📅 2023-07-25
@@ -1076,7 +1076,7 @@ Recent developments in industrial anomaly detection have reshaped method categor
 
 ## 3.3 Anomaly Synthesis [\[awesome-anomaly-synthesis\]](https://github.com/M-3LAB/awesome-anomaly-synthesis) ⭐ 83 | 🐛 0 | 📅 2026-11-24
 
-* RealNet: A Feature Selection Network with Realistic Synthetic Anomaly for Anomaly Detection [\[CVPR 2024\]](https://arxiv.org/abs/2403.05897)[\[code\]](https://github.com/cnulab/RealNet) ⭐ 424 | 🐛 79 | 🌐 Python | 📅 2025-02-12
+* RealNet: A Feature Selection Network with Realistic Synthetic Anomaly for Anomaly Detection [\[CVPR 2024\]](https://arxiv.org/abs/2403.05897)[\[code\]](https://github.com/cnulab/RealNet) ⭐ 423 | 🐛 79 | 🌐 Python | 📅 2025-02-12
 * A Unified Anomaly Synthesis Strategy with Gradient Ascent for Industrial Anomaly Detection and Localization [\[ECCV 2024\]](https://arxiv.org/abs/2407.09359)[\[code\]](https://github.com/cqylunlun/GLASS) ⭐ 402 | 🐛 5 | 🌐 Python | 📅 2026-03-30
 * AnomalyDiffusion: Few-Shot Anomaly Image Generation with Diffusion Model [\[AAAI 2024\]](https://ojs.aaai.org/index.php/AAAI/article/view/28696)[\[code\]](https://github.com/sjtuplayer/anomalydiffusion) ⭐ 335 | 🐛 52 | 🌐 Jupyter Notebook | 📅 2024-08-11
 * Anomaly Anything: Promptable Unseen Visual Anomaly Generation [\[CVPR 2025\]](https://arxiv.org/abs/2406.01078)[\[code\]](https://github.com/EPFL-IMOS/AnomalyAny) ⭐ 310 | 🐛 14 | 🌐 Jupyter Notebook | 📅 2025-06-30
@@ -1188,7 +1188,7 @@ Recent developments in industrial anomaly detection have reshaped method categor
 * Anomaly Factory 3D: A Modular Framework for Diverse Pseudo-Anomaly Synthesis in Unsupervised 3D Anomaly Detection [\[ECCV 2026\]](https://arxiv.org/abs/2606.29181)[\[code\]](https://github.com/vpc-ccg/AF3AD) ⭐ 9 | 🐛 1 | 🌐 Python | 📅 2026-11-02
 * Examining the Source of Defects from a Mechanical Perspective for 3D Anomaly Detection [\[2025\]](https://arxiv.org/abs/2505.05901v2)[\[code\]](https://github.com/hzzzzzhappy/MC4AD) ⭐ 5 | 🐛 1 | 📅 2025-07-31
 * 3D-ADAM: A Dataset for 3D Anomaly Detection in Advanced Manufacturing [\[2025\]](https://arxiv.org/abs/2507.07838)[\[data\]](https://huggingface.co/datasets/pmchard/3D-ADAM)[\[code\]](https://github.com/PaulMcHard/3D-ADAMBench) ⭐ 5 | 🐛 1 | 🌐 Python | 📅 2025-05-25
-* Towards Generalizable 3D Anomaly Detection via Relational Inconsistency Modeling [\[NeurIPS 2026\]](https://arxiv.org/abs/2609.35059)[\[code\]](https://github.com/VisualScienceLab-KHU/GRIM) ⭐ 1 | 🐛 2 | 📅 2026-09-27
+* Towards Generalizable 3D Anomaly Detection via Relational Inconsistency Modeling [\[NeurIPS 2026\]](https://arxiv.org/abs/2609.35059)[\[code\]](https://github.com/VisualScienceLab-KHU/GRIM) ⭐ 2 | 🐛 2 | 🌐 Python | 📅 2026-11-29
 * PointCore: Efficient Unsupervised Point Cloud Anomaly Detector Using Local-Global Features [\[2024\]](https://arxiv.org/abs/2403.01804)
 * R3D-AD: Reconstruction via Diffusion for 3D Anomaly Detection [\[ECCV 2024\]](https://arxiv.org/abs/2407.10862)[\[homepage\]](https://zhouzheyuan.github.io/r3d-ad)
 * Exploiting Point-Language Models with Dual-Prompts for 3D Anomaly Detection [\[2025\]](https://arxiv.org/abs/2502.11307)
@@ -1237,7 +1237,7 @@ Recent developments in industrial anomaly detection have reshaped method categor
 
 ## 3.7 Uniform/Multi-Class AD
 
-* Dinomaly: The Less Is More Philosophy in Multi-Class Unsupervised Anomaly Detection [\[CVPR 2025\]](https://arxiv.org/abs/2405.14325)[\[code\]](https://github.com/guojiajeremy/Dinomaly) ⭐ 557 | 🐛 31 | 🌐 Python | 📅 2026-09-17
+* Dinomaly: The Less Is More Philosophy in Multi-Class Unsupervised Anomaly Detection [\[CVPR 2025\]](https://arxiv.org/abs/2405.14325)[\[code\]](https://github.com/guojiajeremy/Dinomaly) ⭐ 556 | 🐛 31 | 🌐 Python | 📅 2026-09-17
 * Learning Feature Inversion for Multi-class Anomaly Detection under General-purpose COCO-AD Benchmark [\[2024\]](https://arxiv.org/abs/2404.10760)[\[code\]](https://github.com/zhangzjn/ader) ⭐ 353 | 🐛 39 | 🌐 Python | 📅 2025-01-29
 * A Unified Model for Multi-class Anomaly Detection [\[NeurIPS 2022\]](https://arxiv.org/pdf/2206.03687.pdf) [\[code\]](https://github.com/zhiyuanyou/UniAD) ⭐ 332 | 🐛 1 | 🌐 Python | 📅 2022-11-22
 * UniNet: A Contrastive Learning-guided Unified Framework with Feature Selection for Anomaly Detection [\[CVPR 2025\]](https://pangdatangtt.github.io/)[\[code coming soon\]](https://github.com/pangdatangtt/UniNet) ⭐ 138 | 🐛 15 | 🌐 Python | 📅 2025-08-12
@@ -1309,7 +1309,7 @@ Recent developments in industrial anomaly detection have reshaped method categor
 ## 3.9 MLLM-based AD
 
 * AnomalyGPT: Detecting Industrial Anomalies using Large Vision-Language Models [\[AAAI 2024\]](https://arxiv.org/abs/2308.15366)[\[code\]](https://github.com/CASIA-IVA-Lab/AnomalyGPT) ⭐ 1,157 | 🐛 61 | 🌐 Python | 📅 2023-12-20[\[project page\]](https://anomalygpt.github.io/)
-* MMAD: The Comprehensive Benchmark for Multimodal Large Language Models in Industrial Anomaly Detection [\[ICLR 2025\]](https://openreview.net/forum?id=JDiER86r8v)[\[Code\]](https://github.com/jam-cc/MMAD) ⭐ 283 | 🐛 2 | 🌐 Python | 📅 2026-10-23  [\[Data\]](https://huggingface.co/datasets/jiang-cc/MMAD)
+* MMAD: The Comprehensive Benchmark for Multimodal Large Language Models in Industrial Anomaly Detection [\[ICLR 2025\]](https://openreview.net/forum?id=JDiER86r8v)[\[Code\]](https://github.com/jam-cc/MMAD) ⭐ 284 | 🐛 1 | 🌐 Python | 📅 2026-10-23  [\[Data\]](https://huggingface.co/datasets/jiang-cc/MMAD)
 * Towards Generic Anomaly Detection and Understanding: Large-scale Visual-linguistic Model (GPT-4V) Takes the Lead [\[2023\]](https://arxiv.org/abs/2311.02782)[\[code\]](https://github.com/caoyunkang/GPT4V-for-Generic-Anomaly-Detection) ⭐ 130 | 🐛 1 | 📅 2025-03-04
 * IAD-R1: Reinforcing Consistent Reasoning in Industrial Anomaly Detection [\[AAAI 2026\]](https://arxiv.org/abs/2508.09178)[\[code\]](https://github.com/Yanhui-Lee/IAD-R1) ⭐ 102 | 🐛 21 | 🌐 Python | 📅 2025-12-09
 * AD-Copilot: A Vision-Language Assistant for Industrial Anomaly Detection via Visual In-context Comparison [\[2026\]](https://arxiv.org/pdf/2603.13779)[\[Code\]](https://github.com/jam-cc/AD-Copilot) ⭐ 74 | 🐛 5 | 🌐 Python | 📅 2026-04-25[\[Model\]](https://huggingface.co/jiang-cc/AD-Copilot)[\[Demo\]](https://huggingface.co/spaces/jiang-cc/AD-Copilot)
@@ -1379,7 +1379,7 @@ Recent developments in industrial anomaly detection have reshaped method categor
 
 ### Universal Task
 
-* UniMMAD: Unified Multi-Modal and Multi-Class Anomaly Detection via MoE-Driven Feature Decompression [\[CVPR 2026\]](https://arxiv.org/abs/2509.25934)[\[code\]](https://github.com/yuanzhao-CVLAB/UniMMAD) ⭐ 250 | 🐛 4 | 🌐 Python | 📅 2026-10-28
+* UniMMAD: Unified Multi-Modal and Multi-Class Anomaly Detection via MoE-Driven Feature Decompression [\[CVPR 2026\]](https://arxiv.org/abs/2509.25934)[\[code\]](https://github.com/yuanzhao-CVLAB/UniMMAD) ⭐ 251 | 🐛 4 | 🌐 Python | 📅 2026-10-28
 * One Dinomaly2 Detect Them All: A Unified Framework for Full-Spectrum Unsupervised Anomaly Detection [\[2025\]](https://arxiv.org/abs/2510.17611) [\[code\]](https://github.com/guojiajeremy/Dinomaly2) ⭐ 148 | 🐛 6 | 🌐 Python | 📅 2026-11-03
 * Unified Unsupervised Anomaly Detection via Matching Cost Filtering [\[2025\]](https://arxiv.org/abs/2510.03363)[\[code\]](https://github.com/ZHE-SAPI/CostFilter-AD) ⭐ 98 | 🐛 1 | 🌐 Python | 📅 2026-07-03
 * AnomalyMoE: Towards a Language-free Generalist Model for Unified Visual Anomaly Detection [\[AAAI 2025\]](https://arxiv.org/abs/2508.06203)[\[code\]](https://github.com/CASIA-LMC-Lab/AnomalyMoE) ⭐ 35 | 🐛 2 | 🌐 Python | 📅 2025-11-17
@@ -1395,7 +1395,7 @@ Recent developments in industrial anomaly detection have reshaped method categor
 | [BTAD](http://avires.dimi.uniud.it/papers/btad/btad.zip)                                                                                           | 3     | -      | -        | 2830   | Segmentation mask | RGB real              | 2021         |
 | [CID](https://github.com/LightZH/Insulator-Defect-Detection) ⭐ 8 \| 🐛 0 \| 📅 2024-04-30                                                          | 1     | 4060   | 233      | 4293   | Segmentation mask | RGB real              | 2024,TIM     |
 | [DAGM](https://www.kaggle.com/datasets/mhskjelvareid/dagm-2007-competition-dataset-optical-inspection)                                             | 10    | -      | -        | 11500  | Segmentation mask | RGB synthetic         | 2007         |
-| [DEEPPCB](https://github.com/tangsanli5201/DeepPCB) ⭐ 583 \| 🐛 9 \| 🌐 Python \| 📅 2018-12-19                                                    | 1     | -      | -        | 1500   | Bounding box      | RGB synthetic         | 2019         |
+| [DEEPPCB](https://github.com/tangsanli5201/DeepPCB) ⭐ 585 \| 🐛 9 \| 🌐 Python \| 📅 2018-12-19                                                    | 1     | -      | -        | 1500   | Bounding box      | RGB synthetic         | 2019         |
 | [DTD-Synthetic](https://drive.google.com/drive/folders/10OyPzvI3H6llCZBxKxFlKWt1Pw1tkMK1)                                                          | 12    | -      | -        | -      | Segmentation mask | RGB synthetic         | WACV,2024    |
 | [Eyecandies](https://eyecan-ai.github.io/eyecandies/)                                                                                              | 10    | 13250  | 2250     | 15500  | Segmentation mask | RGBD synthetic image  | ACCV,2022    |
 | [Fabirc dataset](http://hub.hku.hk/bitstream/10722/229176/1/content.pdf)                                                                           | 1     | 25     | 25       | 50     | Segmentation mask | RGB synthetic         | PR,2016      |
@@ -1421,10 +1421,10 @@ Recent developments in industrial anomaly detection have reshaped method categor
 | [VisA](https://github.com/amazon-science/spot-diff) ⭐ 280 \| 🐛 4 \| 🌐 Python \| 📅 2022-09-22                                                    | 12    | 9621   | 1200     | 10821  | Segmentation mask | RGB real              | ECCV,2022    |
 | [RAD](https://github.com/hustCYQ/RAD-dataset) ⭐ 11 \| 🐛 1 \| 🌐 Python \| 📅 2024-09-19                                                           | 4     | 213    | 1224     | 1224   | Segmentation mask | RGB real              | CASE,2024    |
 
-* (DEEP PCB)Online PCB defect detector on a new PCB defect dataset [\[2019\]](https://arxiv.org/pdf/1902.06197.pdf) [\[data\]](https://github.com/tangsanli5201/DeepPCB) ⭐ 583 | 🐛 9 | 🌐 Python | 📅 2018-12-19
+* (DEEP PCB)Online PCB defect detector on a new PCB defect dataset [\[2019\]](https://arxiv.org/pdf/1902.06197.pdf) [\[data\]](https://github.com/tangsanli5201/DeepPCB) ⭐ 585 | 🐛 9 | 🌐 Python | 📅 2018-12-19
 * The Woven Fabric Defect Detection (WFDD) dataset [\[2024\]](https://arxiv.org/abs/2407.09359)[\[data\]](https://github.com/cqylunlun/GLASS?tab=readme-ov-file#1wfdd-download-link) ⭐ 402 | 🐛 5 | 🌐 Python | 📅 2026-03-30
 * (CPLID) Insulator Data Set - Chinese Power Line Insulator Dataset [\[data\]](https://github.com/InsulatorData/InsulatorDataSet) ⭐ 369 | 🐛 5 | 📅 2018-11-19
-* MMAD: The First-Ever Comprehensive Benchmark for Multimodal Large Language Models in Industrial Anomaly Detection [\[ICLR 2025\]](https://arxiv.org/abs/2410.09453) [\[data\]](https://github.com/jam-cc/MMAD) ⭐ 283 | 🐛 2 | 🌐 Python | 📅 2026-10-23✨✨✨
+* MMAD: The First-Ever Comprehensive Benchmark for Multimodal Large Language Models in Industrial Anomaly Detection [\[ICLR 2025\]](https://arxiv.org/abs/2410.09453) [\[data\]](https://github.com/jam-cc/MMAD) ⭐ 284 | 🐛 1 | 🌐 Python | 📅 2026-10-23✨✨✨
 * (VisA)SPot-the-Difference Self-supervised Pre-training for Anomaly Detection and Segmentation [\[ECCV 2022\]](https://arxiv.org/pdf/2207.14315.pdf) [\[data\]](https://github.com/amazon-science/spot-diff) ⭐ 280 | 🐛 4 | 🌐 Python | 📅 2022-09-22✨✨✨
 * (MTD)Surface defect saliency of magnetic tile [\[2020\]](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=\&arnumber=8560423) [\[data\]](https://github.com/abin24/Magnetic-tile-defect-datasets.) ⭐ 229 | 🐛 6 | 📅 2020-05-09
 * InsPLAD: A Dataset and Benchmark for Power Line Asset Inspection in UAV Images [\[IJRS 2023\]](https://arxiv.org/abs/2311.01619)[\[data\]](https://github.com/andreluizbvs/InsPLAD) ⭐ 188 | 🐛 0 | 📅 2026-08-04
@@ -1540,4 +1540,4 @@ If you find this paper and repository useful, please cite our paper☺️.
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
