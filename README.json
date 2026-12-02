@@ -68,7 +68,7 @@
             "open_issues": 1,
             "owner": "jam-cc",
             "repo": "MMAD",
-            "stars": 284,
+            "stars": 286,
             "topics": []
           },
           "first_seen": "2026-08-28T17:30:13.771Z"
@@ -89,7 +89,7 @@
             "open_issues": 0,
             "owner": "M-3LAB",
             "repo": "awesome-anomaly-synthesis",
-            "stars": 83,
+            "stars": 84,
             "topics": [
               "anomaly-detection",
               "anomaly-synthesis",
@@ -110,11 +110,11 @@
             "id": 1090905215,
             "language": null,
             "license": "MIT",
-            "last_commit": "2026-11-29T18:51:51Z",
+            "last_commit": "2026-12-01T16:25:21Z",
             "open_issues": 0,
             "owner": "M-3LAB",
             "repo": "awesome-3d-anomaly-detection",
-            "stars": 156,
+            "stars": 157,
             "topics": [
               "3d",
               "anomaly-detection",
@@ -216,7 +216,7 @@
             "open_issues": 31,
             "owner": "guojiajeremy",
             "repo": "Dinomaly",
-            "stars": 556,
+            "stars": 557,
             "topics": [
               "anomaly-detection"
             ]
@@ -239,7 +239,7 @@
             "open_issues": 6,
             "owner": "guojiajeremy",
             "repo": "Dinomaly2",
-            "stars": 148,
+            "stars": 149,
             "topics": []
           },
           "first_seen": "2026-08-28T17:30:13.771Z"
@@ -336,7 +336,7 @@
             "open_issues": 84,
             "owner": "amazon-science",
             "repo": "patchcore-inspection",
-            "stars": 1462,
+            "stars": 1463,
             "topics": []
           },
           "first_seen": "2026-08-28T17:30:13.771Z"
@@ -462,7 +462,7 @@
             "open_issues": 61,
             "owner": "CASIA-LMC-Lab",
             "repo": "AnomalyGPT",
-            "stars": 1157,
+            "stars": 1158,
             "topics": []
           },
           "first_seen": "2026-08-28T17:30:13.771Z"
@@ -707,7 +707,7 @@
             "open_issues": 0,
             "owner": "M-3LAB",
             "repo": "Real3D-AD",
-            "stars": 172,
+            "stars": 173,
             "topics": [
               "3d-anomaly-detection",
               "anomaly-detection",
@@ -852,11 +852,11 @@
             "id": 423775360,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-30T13:44:26Z",
-            "open_issues": 114,
+            "last_commit": "2026-12-01T11:19:33Z",
+            "open_issues": 119,
             "owner": "open-edge-platform",
             "repo": "anomalib",
-            "stars": 6441,
+            "stars": 6444,
             "topics": [
               "anomaly-detection",
               "anomaly-localization",
@@ -934,7 +934,7 @@
             "open_issues": 1,
             "owner": "jam-cc",
             "repo": "MMAD",
-            "stars": 284,
+            "stars": 286,
             "topics": []
           },
           "first_seen": "2026-08-28T17:30:13.771Z"
@@ -1397,6 +1397,27 @@
                 "topics": []
               },
               "first_seen": "2026-09-20T09:52:50.611Z"
+            },
+            {
+              "node_type": "item",
+              "title": "Fast Dynamic Prototypes for Unsupervised Anomaly Detection and Localization [ECCV 2026]",
+              "description": "[code coming soon]",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Official PyTorch implementation of Fast Dynamic Prototypes （FDP, ECCV 2026)",
+                "homepage": null,
+                "id": 1282853239,
+                "language": "Python",
+                "license": "Apache-2.0",
+                "last_commit": "2026-12-01T02:52:29Z",
+                "open_issues": 0,
+                "owner": "lmlpy",
+                "repo": "FDP",
+                "stars": 0,
+                "topics": []
+              },
+              "first_seen": "2026-12-02T00:01:58.345Z"
             }
           ],
           "description": null,
@@ -1491,7 +1512,7 @@
                 "open_issues": 2,
                 "owner": "CLendering",
                 "repo": "SubspaceAD",
-                "stars": 299,
+                "stars": 301,
                 "topics": []
               },
               "first_seen": "2026-08-28T17:30:13.771Z"
@@ -1579,7 +1600,7 @@
                 "open_issues": 2,
                 "owner": "MaticFuc",
                 "repo": "AnomalyVFM",
-                "stars": 82,
+                "stars": 83,
                 "topics": [
                   "anomaly-detection",
                   "cvpr",
@@ -1952,7 +1973,7 @@
                 "open_issues": 2,
                 "owner": "gaobb",
                 "repo": "AdaptCLIP",
-                "stars": 193,
+                "stars": 194,
                 "topics": [
                   "anomaly-detection",
                   "few-shot-anomaly-detection",
@@ -1977,7 +1998,7 @@
                 "open_issues": 0,
                 "owner": "yuxin-jiang",
                 "repo": "Anomagic",
-                "stars": 161,
+                "stars": 162,
                 "topics": [
                   "anomaly-detection",
                   "computer-vision",
@@ -2005,7 +2026,7 @@
                 "open_issues": 21,
                 "owner": "Yanhui-Lee",
                 "repo": "IAD-R1",
-                "stars": 102,
+                "stars": 103,
                 "topics": []
               },
               "first_seen": "2026-08-28T17:30:13.771Z"
@@ -2478,7 +2499,7 @@
                 "open_issues": 0,
                 "owner": "hjf02",
                 "repo": "RareCLIP",
-                "stars": 30,
+                "stars": 32,
                 "topics": []
               },
               "first_seen": "2026-08-28T17:30:13.771Z"
@@ -2639,7 +2660,7 @@
                 "open_issues": 31,
                 "owner": "guojiajeremy",
                 "repo": "Dinomaly",
-                "stars": 556,
+                "stars": 557,
                 "topics": [
                   "anomaly-detection"
                 ]
@@ -2658,7 +2679,7 @@
                 "id": 939717036,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-05-26T06:44:51Z",
+                "last_commit": "2026-12-01T08:57:05Z",
                 "open_issues": 45,
                 "owner": "luow23",
                 "repo": "INP-Former",
@@ -2830,7 +2851,7 @@
                 "open_issues": 5,
                 "owner": "MapleBoat",
                 "repo": "MulSen-AD",
-                "stars": 99,
+                "stars": 100,
                 "topics": []
               },
               "first_seen": "2026-08-28T17:30:13.771Z"
@@ -2872,7 +2893,7 @@
                 "open_issues": 2,
                 "owner": "farzad-bz",
                 "repo": "DeCo-Diff",
-                "stars": 70,
+                "stars": 71,
                 "topics": []
               },
               "first_seen": "2026-08-28T17:30:13.771Z"
@@ -2893,7 +2914,7 @@
                 "open_issues": 2,
                 "owner": "farzad-bz",
                 "repo": "DeCo-Diff",
-                "stars": 70,
+                "stars": 71,
                 "topics": []
               },
               "first_seen": "2026-08-28T17:30:13.771Z"
@@ -3131,11 +3152,11 @@
             "id": 423775360,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-30T13:44:26Z",
-            "open_issues": 114,
+            "last_commit": "2026-12-01T11:19:33Z",
+            "open_issues": 119,
             "owner": "open-edge-platform",
             "repo": "anomalib",
-            "stars": 6441,
+            "stars": 6444,
             "topics": [
               "anomaly-detection",
               "anomaly-localization",
@@ -3241,7 +3262,7 @@
             "open_issues": 5,
             "owner": "cnulab",
             "repo": "HiAD",
-            "stars": 143,
+            "stars": 144,
             "topics": []
           },
           "first_seen": "2026-08-28T17:30:13.771Z"
@@ -4121,7 +4142,7 @@
                     "open_issues": 84,
                     "owner": "amazon-science",
                     "repo": "patchcore-inspection",
-                    "stars": 1462,
+                    "stars": 1463,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T17:30:13.771Z"
@@ -4389,6 +4410,27 @@
                     "topics": []
                   },
                   "first_seen": "2026-08-28T17:30:13.771Z"
+                },
+                {
+                  "node_type": "item",
+                  "title": "Fast Dynamic Prototypes for Unsupervised Anomaly Detection and Localization [ECCV 2026]",
+                  "description": "[code coming soon]",
+                  "children": [],
+                  "repo_info": {
+                    "archived": false,
+                    "description": "Official PyTorch implementation of Fast Dynamic Prototypes （FDP, ECCV 2026)",
+                    "homepage": null,
+                    "id": 1282853239,
+                    "language": "Python",
+                    "license": "Apache-2.0",
+                    "last_commit": "2026-12-01T02:52:29Z",
+                    "open_issues": 0,
+                    "owner": "lmlpy",
+                    "repo": "FDP",
+                    "stars": 0,
+                    "topics": []
+                  },
+                  "first_seen": "2026-12-02T00:01:58.345Z"
                 }
               ],
               "description": null,
@@ -4413,7 +4455,7 @@
                     "open_issues": 61,
                     "owner": "CASIA-LMC-Lab",
                     "repo": "AnomalyGPT",
-                    "stars": 1157,
+                    "stars": 1158,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T17:30:13.771Z"
@@ -4434,7 +4476,7 @@
                     "open_issues": 76,
                     "owner": "zqhang",
                     "repo": "AnomalyCLIP",
-                    "stars": 684,
+                    "stars": 683,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T17:30:13.771Z"
@@ -5821,7 +5863,7 @@
                     "open_issues": 76,
                     "owner": "zqhang",
                     "repo": "AnomalyCLIP",
-                    "stars": 684,
+                    "stars": 683,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T17:30:13.771Z"
@@ -5842,7 +5884,7 @@
                     "open_issues": 33,
                     "owner": "xrli-U",
                     "repo": "MuSc",
-                    "stars": 437,
+                    "stars": 438,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T17:30:13.771Z"
@@ -5932,7 +5974,7 @@
                     "open_issues": 2,
                     "owner": "gaobb",
                     "repo": "AdaptCLIP",
-                    "stars": 193,
+                    "stars": 194,
                     "topics": [
                       "anomaly-detection",
                       "few-shot-anomaly-detection",
@@ -5999,7 +6041,7 @@
                     "open_issues": 21,
                     "owner": "Yanhui-Lee",
                     "repo": "IAD-R1",
-                    "stars": 102,
+                    "stars": 103,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T17:30:13.771Z"
@@ -6041,7 +6083,7 @@
                     "open_issues": 2,
                     "owner": "MaticFuc",
                     "repo": "AnomalyVFM",
-                    "stars": 82,
+                    "stars": 83,
                     "topics": [
                       "anomaly-detection",
                       "cvpr",
@@ -6317,7 +6359,7 @@
                     "open_issues": 61,
                     "owner": "CASIA-LMC-Lab",
                     "repo": "AnomalyGPT",
-                    "stars": 1157,
+                    "stars": 1158,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T17:30:13.771Z"
@@ -7276,7 +7318,7 @@
                 "open_issues": 0,
                 "owner": "yuxin-jiang",
                 "repo": "Anomagic",
-                "stars": 161,
+                "stars": 162,
                 "topics": [
                   "anomaly-detection",
                   "computer-vision",
@@ -7771,7 +7813,7 @@
             "open_issues": 0,
             "owner": "M-3LAB",
             "repo": "awesome-anomaly-synthesis",
-            "stars": 83,
+            "stars": 84,
             "topics": [
               "anomaly-detection",
               "anomaly-synthesis",
@@ -8032,7 +8074,7 @@
                 "open_issues": 0,
                 "owner": "M-3LAB",
                 "repo": "Real3D-AD",
-                "stars": 172,
+                "stars": 173,
                 "topics": [
                   "3d-anomaly-detection",
                   "anomaly-detection",
@@ -8080,7 +8122,7 @@
                 "open_issues": 5,
                 "owner": "MapleBoat",
                 "repo": "MulSen-AD",
-                "stars": 99,
+                "stars": 100,
                 "topics": []
               },
               "first_seen": "2026-08-28T17:30:13.771Z"
@@ -8632,7 +8674,7 @@
                 "open_issues": 31,
                 "owner": "guojiajeremy",
                 "repo": "Dinomaly",
-                "stars": 556,
+                "stars": 557,
                 "topics": [
                   "anomaly-detection"
                 ]
@@ -9371,7 +9413,7 @@
                 "open_issues": 61,
                 "owner": "CASIA-LMC-Lab",
                 "repo": "AnomalyGPT",
-                "stars": 1157,
+                "stars": 1158,
                 "topics": []
               },
               "first_seen": "2026-08-28T17:30:13.771Z"
@@ -9392,7 +9434,7 @@
                 "open_issues": 1,
                 "owner": "jam-cc",
                 "repo": "MMAD",
-                "stars": 284,
+                "stars": 286,
                 "topics": []
               },
               "first_seen": "2026-08-28T17:30:13.771Z"
@@ -9434,7 +9476,7 @@
                 "open_issues": 21,
                 "owner": "Yanhui-Lee",
                 "repo": "IAD-R1",
-                "stars": 102,
+                "stars": 103,
                 "topics": []
               },
               "first_seen": "2026-08-28T17:30:13.771Z"
@@ -9547,7 +9589,7 @@
                 "open_issues": 1,
                 "owner": "Yanhui-Lee",
                 "repo": "M3-AD",
-                "stars": 14,
+                "stars": 15,
                 "topics": []
               },
               "first_seen": "2026-08-28T17:30:13.771Z"
@@ -9749,7 +9791,7 @@
                     "open_issues": 6,
                     "owner": "guojiajeremy",
                     "repo": "Dinomaly2",
-                    "stars": 148,
+                    "stars": 149,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T17:30:13.771Z"
@@ -9912,7 +9954,7 @@
             "open_issues": 9,
             "owner": "tangsanli5201",
             "repo": "DeepPCB",
-            "stars": 585,
+            "stars": 586,
             "topics": []
           },
           "first_seen": "2026-08-28T17:30:13.771Z"
@@ -10024,7 +10066,7 @@
             "open_issues": 0,
             "owner": "M-3LAB",
             "repo": "Real3D-AD",
-            "stars": 172,
+            "stars": 173,
             "topics": [
               "3d-anomaly-detection",
               "anomaly-detection",
@@ -10118,7 +10160,7 @@
             "open_issues": 9,
             "owner": "tangsanli5201",
             "repo": "DeepPCB",
-            "stars": 585,
+            "stars": 586,
             "topics": []
           },
           "first_seen": "2026-08-28T17:30:13.771Z"
@@ -10181,7 +10223,7 @@
             "open_issues": 1,
             "owner": "jam-cc",
             "repo": "MMAD",
-            "stars": 284,
+            "stars": 286,
             "topics": []
           },
           "first_seen": "2026-08-28T17:30:13.771Z"
@@ -10244,7 +10286,7 @@
             "open_issues": 0,
             "owner": "andreluizbvs",
             "repo": "InsPLAD",
-            "stars": 188,
+            "stars": 189,
             "topics": [
               "ai",
               "anomaly-detection",
@@ -10286,7 +10328,7 @@
             "open_issues": 0,
             "owner": "M-3LAB",
             "repo": "Real3D-AD",
-            "stars": 172,
+            "stars": 173,
             "topics": [
               "3d-anomaly-detection",
               "anomaly-detection",
@@ -10429,7 +10471,7 @@
             "open_issues": 5,
             "owner": "MapleBoat",
             "repo": "MulSen-AD",
-            "stars": 99,
+            "stars": 100,
             "topics": []
           },
           "first_seen": "2026-08-28T17:30:13.771Z"
@@ -10665,7 +10707,7 @@
             "open_issues": 1,
             "owner": "Yanhui-Lee",
             "repo": "M3-AD",
-            "stars": 14,
+            "stars": 15,
             "topics": []
           },
           "first_seen": "2026-08-28T17:30:13.771Z"
@@ -10878,7 +10920,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T17:10:10.641Z",
+    "last_updated": "2026-12-02T00:01:58.345Z",
     "original_repository_info": {
       "archived": false,
       "description": "Paper list and datasets for industrial image anomaly/defect detection (updating). 工业异常/瑕疵检测论文及数据集检索库(持续更新)。",
