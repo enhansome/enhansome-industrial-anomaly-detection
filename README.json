@@ -114,7 +114,7 @@
             "open_issues": 0,
             "owner": "M-3LAB",
             "repo": "awesome-3d-anomaly-detection",
-            "stars": 157,
+            "stars": 158,
             "topics": [
               "3d",
               "anomaly-detection",
@@ -216,7 +216,7 @@
             "open_issues": 31,
             "owner": "guojiajeremy",
             "repo": "Dinomaly",
-            "stars": 557,
+            "stars": 559,
             "topics": [
               "anomaly-detection"
             ]
@@ -336,7 +336,7 @@
             "open_issues": 84,
             "owner": "amazon-science",
             "repo": "patchcore-inspection",
-            "stars": 1463,
+            "stars": 1464,
             "topics": []
           },
           "first_seen": "2026-08-28T17:30:13.771Z"
@@ -801,7 +801,7 @@
             "open_issues": 10,
             "owner": "MaticFuc",
             "repo": "SALAD",
-            "stars": 53,
+            "stars": 54,
             "topics": [
               "anomaly-detection",
               "deep-learning",
@@ -852,11 +852,11 @@
             "id": 423775360,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-01T11:19:33Z",
-            "open_issues": 119,
+            "last_commit": "2026-12-03T02:26:12Z",
+            "open_issues": 122,
             "owner": "open-edge-platform",
             "repo": "anomalib",
-            "stars": 6444,
+            "stars": 6449,
             "topics": [
               "anomaly-detection",
               "anomaly-localization",
@@ -1057,7 +1057,7 @@
                 "open_issues": 0,
                 "owner": "Junhaocai27",
                 "repo": "CMDS-AD",
-                "stars": 25,
+                "stars": 26,
                 "topics": []
               },
               "first_seen": "2026-08-28T17:30:13.771Z"
@@ -1438,7 +1438,7 @@
                 "id": 1143144072,
                 "language": "Python",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-18T13:24:34Z",
+                "last_commit": "2026-12-02T03:28:41Z",
                 "open_issues": 2,
                 "owner": "longkukuhi",
                 "repo": "RAD",
@@ -1512,7 +1512,7 @@
                 "open_issues": 2,
                 "owner": "CLendering",
                 "repo": "SubspaceAD",
-                "stars": 301,
+                "stars": 304,
                 "topics": []
               },
               "first_seen": "2026-08-28T17:30:13.771Z"
@@ -1558,7 +1558,7 @@
                 "open_issues": 0,
                 "owner": "7HHHHH",
                 "repo": "VisualAD",
-                "stars": 149,
+                "stars": 150,
                 "topics": []
               },
               "first_seen": "2026-08-28T17:30:13.771Z"
@@ -1718,27 +1718,6 @@
             },
             {
               "node_type": "item",
-              "title": "Back to Point: Exploring Point-Language Models for Zero-Shot 3D Anomaly Detection [CVPR 2026]",
-              "description": "wistful-8029/BTP-3DAD",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": null,
-                "homepage": null,
-                "id": 1167168852,
-                "language": "Python",
-                "license": null,
-                "last_commit": "2026-06-22T01:18:02Z",
-                "open_issues": 6,
-                "owner": "wistful-8029",
-                "repo": "BTP-3DAD",
-                "stars": 25,
-                "topics": []
-              },
-              "first_seen": "2026-08-28T17:30:13.771Z"
-            },
-            {
-              "node_type": "item",
               "title": "FB-CLIP: Fine-Grained Zero-Shot Anomaly Detection with Foreground-Background Disentanglement [CVPR 2026]",
               "description": "Xi-Mu-Yu/FB-CLIP",
               "children": [],
@@ -1753,6 +1732,27 @@
                 "open_issues": 1,
                 "owner": "Xi-Mu-Yu",
                 "repo": "FB-CLIP",
+                "stars": 26,
+                "topics": []
+              },
+              "first_seen": "2026-08-28T17:30:13.771Z"
+            },
+            {
+              "node_type": "item",
+              "title": "Back to Point: Exploring Point-Language Models for Zero-Shot 3D Anomaly Detection [CVPR 2026]",
+              "description": "wistful-8029/BTP-3DAD",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": null,
+                "homepage": null,
+                "id": 1167168852,
+                "language": "Python",
+                "license": null,
+                "last_commit": "2026-06-22T01:18:02Z",
+                "open_issues": 6,
+                "owner": "wistful-8029",
+                "repo": "BTP-3DAD",
                 "stars": 25,
                 "topics": []
               },
@@ -1781,6 +1781,27 @@
             },
             {
               "node_type": "item",
+              "title": "MAGIC: Few-Shot Mask-Guided Anomaly Inpainting with Prompt Perturbation, Spatially Adaptive Guidance, and Context Awareness [CVPR 2026 Findings]",
+              "description": "SpatialAILab/MAGIC",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": null,
+                "homepage": null,
+                "id": 1023992451,
+                "language": "Python",
+                "license": null,
+                "last_commit": "2026-04-10T04:22:34Z",
+                "open_issues": 0,
+                "owner": "SpatialAILab",
+                "repo": "MAGIC",
+                "stars": 14,
+                "topics": []
+              },
+              "first_seen": "2026-08-28T17:30:13.771Z"
+            },
+            {
+              "node_type": "item",
               "title": "AG-VAS: Anchor-Guided Zero-Shot Visual Anomaly Segmentation with Large Multimodal Models [CVPR 2026]",
               "description": "xiaozhen228/AG-VAS",
               "children": [],
@@ -1796,27 +1817,6 @@
                 "owner": "xiaozhen228",
                 "repo": "AG-VAS",
                 "stars": 14,
-                "topics": []
-              },
-              "first_seen": "2026-08-28T17:30:13.771Z"
-            },
-            {
-              "node_type": "item",
-              "title": "MAGIC: Few-Shot Mask-Guided Anomaly Inpainting with Prompt Perturbation, Spatially Adaptive Guidance, and Context Awareness [CVPR 2026 Findings]",
-              "description": "SpatialAILab/MAGIC",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": null,
-                "homepage": null,
-                "id": 1023992451,
-                "language": "Python",
-                "license": null,
-                "last_commit": "2026-04-10T04:22:34Z",
-                "open_issues": 0,
-                "owner": "SpatialAILab",
-                "repo": "MAGIC",
-                "stars": 13,
                 "topics": []
               },
               "first_seen": "2026-08-28T17:30:13.771Z"
@@ -1945,7 +1945,7 @@
                 "open_issues": 4,
                 "owner": "CROVO1026",
                 "repo": "MRAD",
-                "stars": 57,
+                "stars": 58,
                 "topics": []
               },
               "first_seen": "2026-08-28T17:30:13.771Z"
@@ -1973,7 +1973,7 @@
                 "open_issues": 2,
                 "owner": "gaobb",
                 "repo": "AdaptCLIP",
-                "stars": 194,
+                "stars": 195,
                 "topics": [
                   "anomaly-detection",
                   "few-shot-anomaly-detection",
@@ -1998,7 +1998,7 @@
                 "open_issues": 0,
                 "owner": "yuxin-jiang",
                 "repo": "Anomagic",
-                "stars": 162,
+                "stars": 163,
                 "topics": [
                   "anomaly-detection",
                   "computer-vision",
@@ -2403,7 +2403,7 @@
                 "open_issues": 10,
                 "owner": "MaticFuc",
                 "repo": "SALAD",
-                "stars": 53,
+                "stars": 54,
                 "topics": [
                   "anomaly-detection",
                   "deep-learning",
@@ -2660,7 +2660,7 @@
                 "open_issues": 31,
                 "owner": "guojiajeremy",
                 "repo": "Dinomaly",
-                "stars": 557,
+                "stars": 559,
                 "topics": [
                   "anomaly-detection"
                 ]
@@ -2809,7 +2809,7 @@
                 "open_issues": 5,
                 "owner": "fengyan-cv",
                 "repo": "WPFormer",
-                "stars": 113,
+                "stars": 112,
                 "topics": []
               },
               "first_seen": "2026-08-28T17:30:13.771Z"
@@ -3152,11 +3152,11 @@
             "id": 423775360,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-01T11:19:33Z",
-            "open_issues": 119,
+            "last_commit": "2026-12-03T02:26:12Z",
+            "open_issues": 122,
             "owner": "open-edge-platform",
             "repo": "anomalib",
-            "stars": 6444,
+            "stars": 6449,
             "topics": [
               "anomaly-detection",
               "anomaly-localization",
@@ -4142,7 +4142,7 @@
                     "open_issues": 84,
                     "owner": "amazon-science",
                     "repo": "patchcore-inspection",
-                    "stars": 1463,
+                    "stars": 1464,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T17:30:13.771Z"
@@ -4476,7 +4476,7 @@
                     "open_issues": 76,
                     "owner": "zqhang",
                     "repo": "AnomalyCLIP",
-                    "stars": 683,
+                    "stars": 684,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T17:30:13.771Z"
@@ -5741,7 +5741,7 @@
                     "open_issues": 0,
                     "owner": "p4ulk",
                     "repo": "isp-ad",
-                    "stars": 3,
+                    "stars": 4,
                     "topics": [
                       "anomalib",
                       "anomaly-detection",
@@ -5863,7 +5863,7 @@
                     "open_issues": 76,
                     "owner": "zqhang",
                     "repo": "AnomalyCLIP",
-                    "stars": 683,
+                    "stars": 684,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T17:30:13.771Z"
@@ -5974,7 +5974,7 @@
                     "open_issues": 2,
                     "owner": "gaobb",
                     "repo": "AdaptCLIP",
-                    "stars": 194,
+                    "stars": 195,
                     "topics": [
                       "anomaly-detection",
                       "few-shot-anomaly-detection",
@@ -6152,7 +6152,7 @@
                     "open_issues": 4,
                     "owner": "CROVO1026",
                     "repo": "MRAD",
-                    "stars": 57,
+                    "stars": 58,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T17:30:13.771Z"
@@ -6289,7 +6289,7 @@
                     "open_issues": 1,
                     "owner": "Xi-Mu-Yu",
                     "repo": "FB-CLIP",
-                    "stars": 25,
+                    "stars": 26,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T17:30:13.771Z"
@@ -6807,7 +6807,7 @@
                     "open_issues": 0,
                     "owner": "Junhaocai27",
                     "repo": "CMDS-AD",
-                    "stars": 25,
+                    "stars": 26,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T17:30:13.771Z"
@@ -7318,7 +7318,7 @@
                 "open_issues": 0,
                 "owner": "yuxin-jiang",
                 "repo": "Anomagic",
-                "stars": 162,
+                "stars": 163,
                 "topics": [
                   "anomaly-detection",
                   "computer-vision",
@@ -7738,7 +7738,7 @@
                 "open_issues": 0,
                 "owner": "p4ulk",
                 "repo": "isp-ad",
-                "stars": 3,
+                "stars": 4,
                 "topics": [
                   "anomalib",
                   "anomaly-detection",
@@ -8674,7 +8674,7 @@
                 "open_issues": 31,
                 "owner": "guojiajeremy",
                 "repo": "Dinomaly",
-                "stars": 557,
+                "stars": 559,
                 "topics": [
                   "anomaly-detection"
                 ]
@@ -9142,7 +9142,7 @@
                 "open_issues": 1,
                 "owner": "Tokichan",
                 "repo": "CSAD",
-                "stars": 64,
+                "stars": 65,
                 "topics": []
               },
               "first_seen": "2026-08-28T17:30:13.771Z"
@@ -9163,7 +9163,7 @@
                 "open_issues": 10,
                 "owner": "MaticFuc",
                 "repo": "SALAD",
-                "stars": 53,
+                "stars": 54,
                 "topics": [
                   "anomaly-detection",
                   "deep-learning",
@@ -9322,7 +9322,7 @@
                 "open_issues": 1,
                 "owner": "nkthiroto",
                 "repo": "VID-AD",
-                "stars": 13,
+                "stars": 14,
                 "topics": []
               },
               "first_seen": "2026-08-28T17:30:13.771Z"
@@ -9568,7 +9568,7 @@
                 "open_issues": 2,
                 "owner": "mala-lab",
                 "repo": "AnomalyAgent",
-                "stars": 17,
+                "stars": 18,
                 "topics": []
               },
               "first_seen": "2026-08-28T17:30:13.771Z"
@@ -9954,7 +9954,7 @@
             "open_issues": 9,
             "owner": "tangsanli5201",
             "repo": "DeepPCB",
-            "stars": 586,
+            "stars": 589,
             "topics": []
           },
           "first_seen": "2026-08-28T17:30:13.771Z"
@@ -10118,7 +10118,7 @@
             "open_issues": 4,
             "owner": "amazon-science",
             "repo": "spot-diff",
-            "stars": 280,
+            "stars": 281,
             "topics": []
           },
           "first_seen": "2026-08-28T17:30:13.771Z"
@@ -10160,7 +10160,7 @@
             "open_issues": 9,
             "owner": "tangsanli5201",
             "repo": "DeepPCB",
-            "stars": 586,
+            "stars": 589,
             "topics": []
           },
           "first_seen": "2026-08-28T17:30:13.771Z"
@@ -10244,7 +10244,7 @@
             "open_issues": 4,
             "owner": "amazon-science",
             "repo": "spot-diff",
-            "stars": 280,
+            "stars": 281,
             "topics": []
           },
           "first_seen": "2026-08-28T17:30:13.771Z"
@@ -10728,7 +10728,7 @@
             "open_issues": 1,
             "owner": "nkthiroto",
             "repo": "VID-AD",
-            "stars": 13,
+            "stars": 14,
             "topics": []
           },
           "first_seen": "2026-08-28T17:30:13.771Z"
@@ -10819,6 +10819,41 @@
         },
         {
           "node_type": "item",
+          "title": "ISP-AD: a large-scale real-world dataset for advancing industrial anomaly detection with synthetic and real defects [JIMS 2026]",
+          "description": "[code][data]✨",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Official ISP-AD Dataset repository, providing PyTorch & Anomalib evaluation pipelines for industrial visual anomaly detection.",
+            "homepage": null,
+            "id": 1295176438,
+            "language": "Python",
+            "license": "Apache-2.0",
+            "last_commit": "2026-07-10T14:43:27Z",
+            "open_issues": 0,
+            "owner": "p4ulk",
+            "repo": "isp-ad",
+            "stars": 4,
+            "topics": [
+              "anomalib",
+              "anomaly-detection",
+              "computer-vision",
+              "dataset",
+              "deep-learning",
+              "defect-detection",
+              "industrial-anomaly-detection",
+              "industrial-inspection",
+              "pytorch",
+              "self-supervised-learning",
+              "supervised-learning",
+              "synthetic-data",
+              "unsupervised-learning"
+            ]
+          },
+          "first_seen": "2026-08-28T17:30:13.771Z"
+        },
+        {
+          "node_type": "item",
           "title": "(MPDD2)Anomaly detection for real-world industrial applications: benchmarking recent self-supervised and pretrained methods [ICUMT 2022]",
           "description": "stepanje/MPDD2",
           "children": [],
@@ -10835,41 +10870,6 @@
             "repo": "MPDD2",
             "stars": 3,
             "topics": []
-          },
-          "first_seen": "2026-08-28T17:30:13.771Z"
-        },
-        {
-          "node_type": "item",
-          "title": "ISP-AD: a large-scale real-world dataset for advancing industrial anomaly detection with synthetic and real defects [JIMS 2026]",
-          "description": "[code][data]✨",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Official ISP-AD Dataset repository, providing PyTorch & Anomalib evaluation pipelines for industrial visual anomaly detection.",
-            "homepage": null,
-            "id": 1295176438,
-            "language": "Python",
-            "license": "Apache-2.0",
-            "last_commit": "2026-07-10T14:43:27Z",
-            "open_issues": 0,
-            "owner": "p4ulk",
-            "repo": "isp-ad",
-            "stars": 3,
-            "topics": [
-              "anomalib",
-              "anomaly-detection",
-              "computer-vision",
-              "dataset",
-              "deep-learning",
-              "defect-detection",
-              "industrial-anomaly-detection",
-              "industrial-inspection",
-              "pytorch",
-              "self-supervised-learning",
-              "supervised-learning",
-              "synthetic-data",
-              "unsupervised-learning"
-            ]
           },
           "first_seen": "2026-08-28T17:30:13.771Z"
         },
@@ -10920,7 +10920,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T00:01:58.345Z",
+    "last_updated": "2026-12-03T05:19:08.683Z",
     "original_repository_info": {
       "archived": false,
       "description": "Paper list and datasets for industrial image anomaly/defect detection (updating). 工业异常/瑕疵检测论文及数据集检索库(持续更新)。",
@@ -10929,10 +10929,10 @@
       "language": null,
       "license": null,
       "last_commit": "2026-11-05T03:40:06Z",
-      "open_issues": 1,
+      "open_issues": 2,
       "owner": "M-3LAB",
       "repo": "awesome-industrial-anomaly-detection",
-      "stars": 3877,
+      "stars": 3879,
       "topics": [
         "anomaly-detection",
         "anomaly-segmentation",
